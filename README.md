@@ -1,20 +1,20 @@
 <h1 align="center"> 
-  NucleiFuzzer = Nuclei + Paramspider + Fuzzing Templates
+  artisan = Nuclei + Paramspider + Fuzzing Templates
   <br>
 </h1>
 
 <p align="center">
-<a href="https://github.com/0xKayala/NucleiFuzzer/issues"><img src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat"></a>
-<a href="https://github.com/0xKayala/NucleiFuzzer/releases"><img src="https://img.shields.io/github/v/release/0xkayala/NucleiFuzzer.svg"></a>
+<a href="https://github.com/0xKayala/artisan/issues"><img src="https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat"></a>
+<a href="https://github.com/0xKayala/artisan/releases"><img src="https://img.shields.io/github/v/release/0xkayala/artisan.svg"></a>
 <a href="https://twitter.com/0xKayala"><img src="https://img.shields.io/twitter/follow/0xKayala.svg?logo=twitter"></a>
 </p>
 
-`NucleiFuzzer` is an automation tool that combines `ParamSpider` and `Nuclei` to enhance web application security testing. It uses `ParamSpider` to identify potential entry points and `Nuclei` fuzzing templates to scan for vulnerabilities. `NucleiFuzzer` streamlines the process, making it easier for security professionals and web developers to detect and address security risks efficiently. Download `Nuclei Fuzzer` to protect your web applications from vulnerabilities and attacks.
+`artisan` is an automation tool that combines `ParamSpider` and `Nuclei` to enhance web application security testing. It uses `ParamSpider` to identify potential entry points and `Nuclei` fuzzing templates to scan for vulnerabilities. `artisan` streamlines the process, making it easier for security professionals and web developers to detect and address security risks efficiently. Download `Nuclei Fuzzer` to protect your web applications from vulnerabilities and attacks.
 
-**Note:** `Nuclei` + `Paramspider` + `Fuzzing Templates` = `NucleiFuzzer` <br><br>
-**Important:** Make sure the tools `Nuclei`, `httpx`, `uro` & `Paramspider` are installed on your machine and executing correctly to use the `NucleiFuzzer` without any issues.
+**Note:** `Nuclei` + `Paramspider` + `Fuzzing Templates` = `artisan` <br><br>
+**Important:** Make sure the tools `Nuclei`, `httpx`, `uro` & `Paramspider` are installed on your machine and executing correctly to use the `artisan` without any issues.
 
-### Tools included:
+# artisan
 [ParamSpider](https://github.com/0xKayala/ParamSpider) `git clone https://github.com/0xKayala/ParamSpider.git`<br><br>
 [Nuclei](https://github.com/projectdiscovery/nuclei) `git clone https://github.com/projectdiscovery/nuclei.git`
 
@@ -22,14 +22,14 @@
 [Fuzzing Templates](https://github.com/0xKayala/fuzzing-templates) `git clone https://github.com/0xKayala/fuzzing-templates.git`
 
 ## Screenshot
-![image](https://github.com/0xKayala/NucleiFuzzer/assets/16838353/d29d18e2-e5b4-4f5f-b1fd-351167fa7c31)
+![image](https://github.com/0xKayala/artisan/assets/16838353/d29d18e2-e5b4-4f5f-b1fd-351167fa7c31)
 
 
 ## Output
-![image](https://github.com/0xKayala/NucleiFuzzer/assets/16838353/16c8eac9-6924-4196-ae71-70e98057e47c)
-![image](https://github.com/0xKayala/NucleiFuzzer/assets/16838353/2b204838-d3ed-4408-9920-ba99a9c528a2)
-![image](https://github.com/0xKayala/NucleiFuzzer/assets/16838353/22943a3d-7fde-4d6b-a84a-62dc9793bdbc)
-![image](https://github.com/0xKayala/NucleiFuzzer/assets/16838353/304f8113-6b65-4ae8-8d23-34bcee750b73)
+![image](https://github.com/0xKayala/artisan/assets/16838353/16c8eac9-6924-4196-ae71-70e98057e47c)
+![image](https://github.com/0xKayala/artisan/assets/16838353/2b204838-d3ed-4408-9920-ba99a9c528a2)
+![image](https://github.com/0xKayala/artisan/assets/16838353/22943a3d-7fde-4d6b-a84a-62dc9793bdbc)
+![image](https://github.com/0xKayala/artisan/assets/16838353/304f8113-6b65-4ae8-8d23-34bcee750b73)
 
 ## Usage
 
@@ -40,7 +40,7 @@ nf -h
 This will display help for the tool. Here are the options it supports.
 
 ```console
-NucleiFuzzer is a Powerful Automation tool for detecting XSS, SQLi, SSRF, Open-Redirect, etc. vulnerabilities in Web Applications
+artisan is a Powerful Automation tool for detecting XSS, SQLi, SSRF, Open-Redirect, etc. vulnerabilities in Web Applications
 
 Usage: /usr/bin/nf [options]
 
@@ -52,23 +52,23 @@ Options:
 
 ## Installation:
 
-To install `NucleiFuzzer`, follow these steps:
+To install `artisan`, follow these steps:
 
 ```
-git clone https://github.com/0xKayala/NucleiFuzzer.git && cd NucleiFuzzer && sudo chmod +x install.sh && ./install.sh && (command -v nf &> /dev/null && nf -h || echo "Installation failed: Command 'nf' not found. Please check for errors during installation.") && cd .. || echo "Failed to clone or navigate to NucleiFuzzer repository. Please check your setup."
+git clone https://github.com/0xKayala/artisan.git && cd artisan && sudo chmod +x install.sh && ./install.sh && (command -v nf &> /dev/null && nf -h || echo "Installation failed: Command 'nf' not found. Please check for errors during installation.") && cd .. || echo "Failed to clone or navigate to artisan repository. Please check your setup."
 ```
 
 ## Examples:
 
-Here are a few examples of how to use NucleiFuzzer:
+Here are a few examples of how to use artisan:
 
-- Run `NucleiFuzzer` on a single domain:
+- Run `artisan` on a single domain:
 
   ```sh
   nf -d example.com
   ```
 
-- Run `NucleiFuzzer` on multiple domains from a file:
+- Run `artisan` on multiple domains from a file:
 
   ```sh
   nf -f file.txt
@@ -76,17 +76,17 @@ Here are a few examples of how to use NucleiFuzzer:
 
 ## Practical Demonstration:
 
-For a Practical Demonstration of the NucleiFuzzer tool see the below video 👇 <br>
+For a Practical Demonstration of the artisan tool see the below video 👇 <br>
 
 [<img src="https://img.youtube.com/vi/2K2gTCHt6kg/hqdefault.jpg" width="600" height="300"/>](https://www.youtube.com/embed/2K2gTCHt6kg)
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=0xKayala/NucleiFuzzer&type=Date)](https://star-history.com/#0xKayala/NucleiFuzzer&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=0xKayala/artisan&type=Date)](https://star-history.com/#0xKayala/artisan&Date)
 
 ## Contributing
 
-Contributions are welcome! If you'd like to contribute to `NucleiFuzzer`, please follow these steps:
+Contributions are welcome! If you'd like to contribute to `artisan`, please follow these steps:
 
 1. Fork the repository.
 2. Create a new branch.
